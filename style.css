@@ -2,7 +2,7 @@
 body {
     font-family: "Noto Sans JP", sans-serif;
     font-optical-sizing: auto;
-    font-weight: <weight>;
+    font-weight: 400;
     font-style: normal;
 }
 * {
@@ -35,7 +35,7 @@ body {
     /* border-radius: 1rem; */
 }
 .navigation h1 {
-    color:#0C9F65;
+    color:red;
     justify-content: start;
 }
 .container .navigation ul {
@@ -56,6 +56,7 @@ body {
     color:#D8D092;
 }
 .imag {
+    height: 100vh;
     background-image:linear-gradient(rgba(0,0,0,0.6)) ,url(pharmacy.jpeg);
     /* opacity: 0.8; */
     background-position: center;
@@ -69,7 +70,7 @@ body {
     padding: 16rem;
     font-style: oblique;
 }
-.imag .block button {
+.imag .block bu  tton {
     font-family: 'Courier New', Courier, monospace;
     font-weight: bold;
     background-color: rgb(0, 0, 0);
@@ -92,7 +93,7 @@ body {
     background:white;
     margin:25px auto;
     padding:1.5rem;
-    width:100%;
+    /* width:100%; */
     border-radius:10px;
     box-shadow:0 5px 15px rgba(0,0,0,.15);
 }
@@ -144,7 +145,8 @@ body {
     align-items: center;
     margin: 3rem;
     padding-left: 5rem;
-    /* box-shadow: 0 4px 8px rgba(0,0,0,.55); */
+    /* box-shadow: 0 4px 8px rgba(0,0,0,.55); 
+    */
 }
 .management img{
     min-width: 200px;
@@ -152,6 +154,7 @@ body {
     background-color: white;
     border-radius: 10px;
     box-shadow: 5px 4px 8px rgba(0,0,0,1);
+    object-fit: cover;
 }
 .management img:hover{
     transform: translateY(-10px);
@@ -213,16 +216,18 @@ body {
 
 .medicines {
     background-color: #f2f2f2;
-    margin-top: 3rem;
-    min-width: 250px;
+    margin-top:3rem;
+    min-width:250px;
     width:25%;
-    max-height: 25%;
-    padding: 10px
+    max-height:25%;
+    padding:10px
     background-color: rgb(255, 255, 255);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     text-align: center;
     border-radius: 15px;
     transition: 0.3s;
+    object-fit: cover;
+    
 }
 .medicines:hover {
     transform: translateY(-8px);
@@ -250,9 +255,9 @@ body {
     padding-bottom: 1rem;
     border-radius: 5px;
     color: rgb(193, 26, 26);
-    &:hover{
-        color: rgb(0, 0, 0);
-    }
+}
+.medicines p:hover{
+    color: rgb(0, 0, 0);
 }
 .service {
     display: flex;
@@ -266,9 +271,9 @@ body {
     font-weight: 400;
     font-style: unset;
     cursor: pointer;
-    &:hover {
-        color: #adad67;
-    }
+}
+.service #sooo:hover{
+    color: #adad67;
 }
 .service #somalia {
     background-color: black;
@@ -277,16 +282,17 @@ body {
     border: 1px solid brown;
     border-radius: 5px;
     cursor: pointer;
-    &:hover {
-        background-color: bisque;
-        color: #adad67;
-    }
+}
+.service #somalia:hover{
+    background-color: bisque;
+    color: #adad67;
 }
 .important {
     padding: 2rem;
 
 }
-.important h2,p {
+.important h2,
+.important p{
     padding-bottom: 0.8rem;
 }
 table {
@@ -353,7 +359,7 @@ tbody tr:nth-of-type(even):hover{
     min-width: 250px;
     width:25%;
     max-height: 25%;
-    padding: 10px
+    padding:10px;
     background-color: rgb(255, 255, 255);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     text-align: center;
@@ -368,6 +374,7 @@ tbody tr:nth-of-type(even):hover{
     height: auto;
     border-radius: 10px;
 }
+
 .title h3 {
     font-size: 25px;
     font-family: Georgia, 'Times New Roman', Times, serif;
@@ -389,6 +396,7 @@ tbody tr:nth-of-type(even):hover{
 .health-card p:hover {
     color: rgb(0, 0, 0);
 }
+
 .apponted {
     text-align: center;
     margin-top: 1.5rem;
@@ -418,8 +426,8 @@ label{
     padding-bottom: 2rem;
     padding-left: 0.6rem;
 }
-input, placeholder {
-    
+input:placeholder {
+    color: #3b1dcf;
     
 }
 input,select{
@@ -530,4 +538,167 @@ option {
     line-height: 14x;
     color: rgba(255, 255, 255, 0.9);
     padding-bottom: 10px;
+}
+/* ===========================
+      RESPONSIVE DESIGN
+=========================== */ */
+
+@media (max-width:992px){
+
+.navigation{
+    flex-direction:column;
+    align-items:center;
+}
+
+.navigation ul{
+    justify-content:center;
+}
+
+.imag{
+    padding:9rem 2rem;
+}
+
+.management{
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.management img{
+    width:300px;
+    max-width:100%;
+}
+
+.medicines,
+.health-card{
+    width:45%;
+}
+
+.forms,
+.contact{
+    width:95%;
+}
+
+.page{
+    width:100%;
+    justify-content:center;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+}
+
+@media (max-width:768px){
+
+.navigation{
+    position:relative;
+}
+
+.navigation ul{
+    flex-direction:column;
+    align-items:center;
+}
+
+.imag{
+    padding:6rem 1rem;
+}
+
+.imag h1{
+    font-size:30px;
+}
+
+.imag p{
+    font-size:16px;
+}
+
+.management{
+    margin:20px;
+    padding:0;
+}
+
+.management span{
+    padding:20px 0;
+    font-size:16px;
+}
+
+.medicines,
+.health-card{
+    width:100%;
+}
+
+.service{
+    flex-direction:column;
+    gap:10px;
+}
+
+.pharmacy p{
+    margin:1rem;
+}
+
+.forms{
+    width:100%;
+}
+
+.contact{
+    width:100%;
+    padding:20px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    margin-left:0;
+}
+
+.page{
+    flex-direction:column;
+    gap:10px;
+}
+
+.page input{
+    width:100%;
+}
+
+table{
+    font-size:14px;
+}
+
+th,
+td{
+    padding:10px;
+}
+
+}
+
+@media (max-width:480px){
+
+.navigation h1{
+    font-size:22px;
+}
+
+.imag{
+    padding:5rem 15px;
+}
+
+.imag h1{
+    font-size:24px;
+}
+
+.imag p{
+    font-size:15px;
+}
+
+.off h1,
+.hero h1{
+    font-size:22px;
+}
+
+.contact h2{
+    font-size:28px;
+}
+
 }
